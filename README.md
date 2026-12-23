@@ -63,16 +63,33 @@ TestFlight-Builds laufen nach max. 90 Tagen ab → Updates sofort installieren.
 
 **C2 – Abbott-App trennen**
 
-1. iPhone-Einstellungen → Datenschutz & Sicherheit → **Bluetooth** → **FreeStyle Libre 3** aus.
-2. Abbott-App im App-Umschalter wegwischen. **Nicht löschen** (Rückweg).
+1. Aktuellen Wert in der Abbott-App notieren (Vergleich für C4).
+2. iPhone-Einstellungen → **Datenschutz & Sicherheit → Bluetooth**.
+3. **FreeStyle Libre 3** → Schalter **aus**.
+4. In derselben Liste: **Juggluco** → Schalter **an** (prüfen!).
+5. Einstellungen verlassen (nach oben wischen → Home-Bildschirm).
+6. **Abbott-App öffnen und prüfen:** Sie muss melden, dass die Bluetooth-Berechtigung fehlt (z. B. „Bluetooth-Berechtigung erforderlich“ / „Signalverlust“), und darf keine neuen Werte mehr zeigen.
+   - Zeigt sie weiter neue Werte → Schritt 3 prüfen, iPhone neu starten, erneut prüfen.
+   - Fragt sie nach Bluetooth-Zugriff → **nicht erlauben**.
+7. Abbott-App schließen: vom unteren Rand nach oben wischen und halten → App-Umschalter → Abbott-App nach oben wegwischen. **Nicht löschen** (Rückweg).
 
 **C3 – Scannen**
 
-1. Juggluco im Vordergrund, iPhone-Oberkante auf den Sensor halten.
-2. Fehler mit „Try again“ → erneut scannen.
-3. Warten, meist ~3 min.
+1. **Juggluco öffnen** (über Home-Bildschirm, nicht aus den Einstellungen heraus).
+2. Prüfen: Account-ID aus C1 noch ≠ 0 (linkes Menü → Settings → Exchange data → Libreview). Dann zurück zum Hauptbildschirm.
+3. Scan starten: im Hauptbildschirm bzw. linken Menü **„Scan“** antippen (Bezeichnung je nach Version). Auf dem iPhone startet NFC **nur** über diese Funktion – iOS zeigt dann das Fenster **„Bereit zum Scannen“**.
+4. **Jetzt erst** iPhone-**Oberkante** (dort sitzt die NFC-Antenne) flach auf den Sensor am Arm halten, ruhig halten bis Vibration/Häkchen (1–3 s). Hülle ggf. abnehmen.
+5. Kommt das Fenster nicht oder läuft ab → Fenster schließen, Schritt 3 wiederholen.
+6. Fehler mit „Try again“ → Schritt 3–4 wiederholen.
+7. Nach erfolgreichem Scan: Juggluco **im Vordergrund lassen**, iPhone nicht sperren, in der Nähe des Sensors bleiben. Bluetooth-Kopplung dauert meist ~3 min (bis ~10 min).
+8. Erster Wert erscheint im Juggluco-Hauptbildschirm.
 
-**C4 – Prüfen:** Wert jede Minute, passt zur Fingermessung, läuft bei gesperrtem iPhone weiter. Erst dann weiter.
+**C4 – Prüfen** (erst dann weiter zu D)
+
+1. Neue Werte jede Minute im Hauptbildschirm.
+2. Wert passt zum notierten Abbott-Wert bzw. zur Fingermessung.
+3. iPhone 10 min sperren → entsperren → Juggluco öffnen: Werte ohne Lücke weitergelaufen.
+4. Abbott-App bleibt geschlossen (nicht öffnen – sonst evtl. Konflikt).
 
 ## D · Libre 3 Kerfstok einrichten
 
@@ -115,6 +132,9 @@ Hinweise:
 | Problem | Lösung |
 | --- | --- |
 | Account-ID bleibt 0 | Screen neu öffnen, warten, Login prüfen |
+| Abbott-App zeigt nach C2 weiter Werte | BT-Schalter FreeStyle Libre 3 prüfen; iPhone neu starten |
+| Kein „Bereit zum Scannen“-Fenster | Scan in Juggluco erneut antippen; Juggluco neu starten |
+| Scan schlägt fehl | Oberkante mittig auf Sensor, ruhig halten, Hülle ab |
 | Nach 10 min kein Wert | Bluetooth aus/an; Abbott-App getrennt?; iPhone neu starten |
 | Werte nur bei offener App | Hintergrundaktualisierung an |
 | Uhr ohne Wert | App auf Uhr gestartet? „Active“/„Glucose“ an? „Garmin Status“ prüfen |
@@ -122,9 +142,11 @@ Hinweise:
 
 ## Rückweg zur Abbott-App
 
-1. Juggluco: Sensor beenden oder Bluetooth-Recht entziehen.
-2. Bluetooth-Recht für FreeStyle Libre 3 wieder an.
-3. Abbott-App: **Sensor starten** → Sensor scannen.
+1. Kerfstok: „Active“ aus (Uhr trennt sich).
+2. iPhone-Einstellungen → Datenschutz & Sicherheit → Bluetooth → **Juggluco aus**, **FreeStyle Libre 3 an**.
+3. Juggluco im App-Umschalter wegwischen.
+4. Abbott-App öffnen → **Sensor starten** / **Scannen** → iPhone-Oberkante auf Sensor.
+5. Warten bis Werte in der Abbott-App kommen; Alarme dort prüfen.
 
 Jeder App-Wechsel braucht einen neuen Scan.
 
@@ -133,4 +155,4 @@ Jeder App-Wechsel braucht einen neuen Scan.
 - [Juggluco](https://www.juggluco.nl/Juggluco/index.html) · [iOS](https://www.juggluco.nl/Juggluco/iOSJuggluco.html) · [Libre 3](https://www.juggluco.nl/Juggluco/libre3/) · [LibreView](https://www.juggluco.nl/Jugglucohelp/libreview.html) · [FAQ](https://www.juggluco.nl/Juggluco/faq.html)
 - [Libre 3 Kerfstok (Connect IQ)](https://apps.garmin.com/apps/44d1b2ed-bb3d-4b14-a6cf-e52544207f6c)
 
-Stand: 22.12.2026
+Stand: 23.12.2026
